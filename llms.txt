@@ -1,0 +1,51 @@
+# Stock-TA
+
+> Stock charts with 57 technical indicators, strategy backtests and price alerts.
+
+Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no account and no in-app purchases. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045)
+- [Google Play](https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta)
+
+## Features
+
+- [Stock-TA overview](https://acorbin3.github.io/stock-ta/): Stock-TA draws candlestick charts for US stocks with 57 indicators, six preset backtests and price alerts. Free on iPhone and Android, no account.
+- [A stock chart app with 57 technical indicators](https://acorbin3.github.io/stock-ta/stock-chart-technical-indicators/): Put RSI, MACD, Bollinger Bands and 54 other indicators on any US stock chart, each with its own settings and colors. Free app, no account needed.
+- [Backtest a trading strategy on a stock's past prices](https://acorbin3.github.io/stock-ta/backtest-trading-strategy-stocks/): Test six common strategies, from RSI 30/70 to a MACD cross, on any US stock's past prices and compare them with buy and hold. Free phone app.
+- [A stock price alert app with no sign-up](https://acorbin3.github.io/stock-ta/stock-price-alert-app/): Get a notification when a US stock goes above or below your price. Set it in two taps, no account. Alerts can arrive a few minutes after the move.
+- [An app that lists the most active US stocks](https://acorbin3.github.io/stock-ta/most-active-stocks-app/): See up to 100 of the most active US stocks with price, today's change and a 5-day trend line. Star favorites, open a chart in one tap. Free app.
+- [A candlestick chart app for US stocks](https://acorbin3.github.io/stock-ta/stock-candlestick-chart-app/): Candlestick charts for US stocks, funds and indexes in nine time periods from 1 minute to 1 month. Pan, zoom, crosshair. Free, no account.
+- [A stock chart app without an account](https://acorbin3.github.io/stock-ta/stock-app-no-account/): Stock-TA shows stock charts, indicators and price alerts with no sign-up and no ads. Your favorites and alerts stay on your phone.
+
+## Guides
+
+- [How to read a stock chart](https://acorbin3.github.io/stock-ta/guides/how-to-read-a-stock-chart/): What the axes, candles, volume bars and time periods on a stock chart mean, and the order to read them in.
+- [How to read candlestick patterns](https://acorbin3.github.io/stock-ta/guides/how-to-read-candlestick-patterns/): How a candle is built, five common patterns such as the doji and hammer, and why context matters more than shape.
+- [What RSI tells you on a stock chart](https://acorbin3.github.io/stock-ta/guides/what-is-rsi-in-stocks/): What the Relative Strength Index measures, how the 14-period formula works, and why overbought and oversold are weaker words than they sound.
+- [How to read MACD on a stock chart](https://acorbin3.github.io/stock-ta/guides/how-to-read-macd/): What the MACD line, signal line and histogram show, how the 12, 26 and 9 settings work, and where MACD misleads.
+- [Bollinger Bands explained](https://acorbin3.github.io/stock-ta/guides/bollinger-bands-explained/): How the three Bollinger Bands lines are calculated, what squeezes and band touches mean, and how earnings gaps distort them.
+- [The 50-day and 200-day moving averages explained](https://acorbin3.github.io/stock-ta/guides/50-day-200-day-moving-average/): What the 50-day and 200-day moving averages are, how they are calculated, why they lag and their weekly-chart equivalents.
+- [Golden cross vs death cross](https://acorbin3.github.io/stock-ta/guides/golden-cross-vs-death-cross/): What golden and death crosses are, why they arrive late, how faster crossovers compare and how to check one against past prices.
+- [How to read volume on a stock chart](https://acorbin3.github.io/stock-ta/guides/how-to-read-stock-volume/): What volume bars count, how to judge high volume, and how OBV, Money Flow Index and Chaikin Money Flow are built.
+- [What ATR (average true range) means on a stock chart](https://acorbin3.github.io/stock-ta/guides/what-is-average-true-range/): What average true range measures, the true range formula that counts gaps, how to read an ATR value and where it misleads.
+- [What backtesting a trading strategy means](https://acorbin3.github.io/stock-ta/guides/what-is-backtesting/): How a backtest works, the numbers it reports, why results can look better than reality and why they do not carry forward.
+- [Daily vs weekly stock charts](https://acorbin3.github.io/stock-ta/guides/daily-vs-weekly-stock-charts/): What daily, weekly and intraday candles cover, what each chart hides, and how indicators change with the time frame.
+- [Why stocks gap up or down at the open](https://acorbin3.github.io/stock-ta/guides/why-stocks-gap-at-the-open/): Why a stock can open far from its last close, how charts show it, whether gaps fill and what they do to indicators.
+- [Why stock quotes are delayed](https://acorbin3.github.io/stock-ta/guides/why-stock-quotes-are-delayed/): Why free stock prices are often 15 minutes old, how to tell if a quote is delayed and when the delay matters.
+- [How stock price alerts work](https://acorbin3.github.io/stock-ta/guides/how-stock-price-alerts-work/): What a stock price alert is made of, where the checking happens, why alerts arrive late and how they differ from orders.
+- [What most active stocks are](https://acorbin3.github.io/stock-ta/guides/what-are-most-active-stocks/): How most active lists are ranked, why stocks land on them, how they differ from gainers and losers and what they leave out.
+
+## Common questions
+
+- Is Stock-TA free? Yes. It is free to download, shows no ads and has no in-app purchases or subscription.
+- Are the stock prices real time? Don't count on it. The app refreshes the price about every 15 seconds while a chart is open, but the data comes from a third-party provider and may be delayed, often by 15 minutes or more.
+- Which stocks can I chart? US stocks, funds and indexes, priced in US dollars. Search by company name or ticker, for example AAPL or MSFT.
+- Can I buy or sell stocks in Stock-TA? No. Stock-TA is a charting and information tool. It does not connect to a brokerage, place orders or give financial advice.
+- Do I need to create an account? No. The app has no sign-in. Your settings, favorites and alerts are saved on your device.
+- Does it work on tablets? Yes, on iPad and Android tablets, in portrait or landscape. On a wide screen the market list sits beside the chart.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/stock-ta/llms-full.txt)
