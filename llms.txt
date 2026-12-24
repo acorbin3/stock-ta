@@ -37,6 +37,71 @@ Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.
 - [How stock price alerts work](https://acorbin3.github.io/stock-ta/guides/how-stock-price-alerts-work/): What a stock price alert is made of, where the checking happens, why alerts arrive late and how they differ from orders.
 - [What most active stocks are](https://acorbin3.github.io/stock-ta/guides/what-are-most-active-stocks/): How most active lists are ranked, why stocks land on them, how they differ from gainers and losers and what they leave out.
 
+## Candlestick patterns
+
+- [Candlestick patterns, drawn and defined](https://acorbin3.github.io/stock-ta/candlestick-patterns/): Thirty candlestick patterns drawn from numbers, with exact definitions and their limits.
+- [Doji candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/doji/): Open and close almost equal, so the body is a line. Read as a session that ended in a tie.
+- [Dragonfly doji candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/dragonfly-doji/): Open, close and high nearly equal with a long lower wick: a T shape. Read as sellers losing the session late.
+- [Gravestone doji candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/gravestone-doji/): Open, close and low nearly equal with a long upper wick: an upside-down T. Read as a failed push higher.
+- [Long-legged doji candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/long-legged-doji/): A doji with long wicks above and below. A wide-ranging session that closed where it opened.
+- [Spinning top candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/spinning-top/): Small body in the middle with a longer wick on each side. Read as a pause with no clear winner.
+- [Marubozu candlestick](https://acorbin3.github.io/stock-ta/candlestick-patterns/marubozu/): A long body with no wicks. One side controlled the session from open to close.
+- [Hammer candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/hammer/): Small body on top, long lower wick, after a decline. Read as buyers stepping in late in the session.
+- [Inverted hammer candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/inverted-hammer/): Small body at the bottom, long upper wick, after a decline. Read as a first push by buyers.
+- [Hanging man candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/hanging-man/): A hammer shape after an advance. Read as a warning that sellers appeared during the session.
+- [Shooting star candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/shooting-star/): Small body at the bottom, long upper wick, after an advance. Read as a rally that was sold.
+- [Bullish engulfing candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/bullish-engulfing/): A down candle, then a larger up candle whose body covers it. Read as buyers taking over after a decline.
+- [Bearish engulfing candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/bearish-engulfing/): An up candle, then a larger down candle whose body covers it. Read as sellers taking over after an advance.
+- [Piercing line candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/piercing-line/): A long down candle, then an up candle that opens lower and closes past the first body's midpoint.
+- [Dark cloud cover candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/dark-cloud-cover/): A long up candle, then a down candle that opens higher and closes below the first body's midpoint.
+- [Bullish harami candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/bullish-harami/): A long down candle, then a small candle inside its body. Read as selling pressure fading.
+- [Bearish harami candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/bearish-harami/): A long up candle, then a small candle inside its body. Read as buying pressure fading.
+- [Harami cross candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/harami-cross/): A long candle followed by a doji inside its body. Read as momentum stopping abruptly.
+- [Tweezer top candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/tweezer-top/): Two candles in a row with matching highs after an advance. Read as a ceiling tested twice.
+- [Tweezer bottom candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/tweezer-bottom/): Two candles in a row with matching lows after a decline. Read as a floor tested twice.
+- [Morning star candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/morning-star/): Long down candle, small candle below it, long up candle. Read as a decline pausing and turning.
+- [Evening star candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/evening-star/): Long up candle, small candle above it, long down candle. Read as an advance stalling and turning.
+- [Three white soldiers candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-white-soldiers/): Three long up candles in a row, each opening inside the last body and closing near its high.
+- [Three black crows candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-black-crows/): Three long down candles in a row, each opening inside the last body and closing near its low.
+- [Three inside up candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-inside-up/): A bullish harami followed by a third up candle that closes higher. Read as a confirmed stall and turn.
+- [Three inside down candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-inside-down/): A bearish harami followed by a third down candle that closes lower. Read as a stall that gave way.
+- [Three outside up candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-outside-up/): A bullish engulfing pair, then a third up candle with a higher close.
+- [Three outside down candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/three-outside-down/): A bearish engulfing pair, then a third down candle with a lower close.
+- [Rising three methods candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/rising-three-methods/): Long up candle, three small candles inside its range, long up candle to a new high close.
+- [Falling three methods candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/falling-three-methods/): Long down candle, three small candles inside its range, long down candle to a new low close.
+- [Abandoned baby candlestick pattern](https://acorbin3.github.io/stock-ta/candlestick-patterns/abandoned-baby/): A doji left alone by a gap on each side, wicks included. A strict and rare three-candle pattern.
+
+## Chart patterns
+
+- [Chart patterns, drawn and defined](https://acorbin3.github.io/stock-ta/chart-patterns/): Fourteen classic chart patterns drawn from plotted points, with their rules and limits.
+- [Head and shoulders chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/head-and-shoulders/): Three peaks with the middle one highest, and a neckline under the troughs. Read as an advance losing its footing.
+- [Inverse head and shoulders chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/inverse-head-and-shoulders/): Three lows with the middle one deepest, and a neckline over the peaks. Read as a decline running out.
+- [Double top chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/double-top/): Two peaks at about the same price with a trough between: an M shape. Read as a ceiling that held twice.
+- [Double bottom chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/double-bottom/): Two lows at about the same price with a peak between: a W shape. Read as a floor that held twice.
+- [Triple top chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/triple-top/): Three peaks at about the same price. Read as resistance that held three times before support gave way.
+- [Triple bottom chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/triple-bottom/): Three lows at about the same price. Read as support that held three times before resistance gave way.
+- [Ascending triangle chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/ascending-triangle/): A flat line across the highs and a rising line under the lows. Read as buyers pressing against a fixed ceiling.
+- [Descending triangle chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/descending-triangle/): A flat line under the lows and a falling line across the highs. Read as sellers pressing on a fixed floor.
+- [Symmetrical triangle chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/symmetrical-triangle/): Lower highs and higher lows squeezing toward a point. Read as balance, with no built-in direction.
+- [Bull flag chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/bull-flag/): A sharp rise, then a small downward-sloping channel. Read as a brief rest in a strong advance.
+- [Bear flag chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/bear-flag/): A sharp drop, then a small upward-sloping channel. Read as a weak bounce inside a decline.
+- [Cup and handle chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/cup-and-handle/): A rounded U back to an old high, then a small dip near the rim. Read as sellers at a prior high being absorbed.
+- [Rising wedge chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/rising-wedge/): Two rising lines that converge, the lower one steeper. Read as an advance making less headway each time.
+- [Falling wedge chart pattern](https://acorbin3.github.io/stock-ta/chart-patterns/falling-wedge/): Two falling lines that converge, the upper one steeper. Read as a decline making less headway each time.
+
+## Stock calculators
+
+- [Stock calculators with the formulas shown](https://acorbin3.github.io/stock-ta/stock-calculators/): Nine stock calculators, each with its formula and a worked example.
+- [Stock percentage gain and loss calculator](https://acorbin3.github.io/stock-ta/stock-calculators/percentage-gain-loss-calculator/): Percent and dollar change between a buy price and a sell or current price.
+- [Stock average price calculator](https://acorbin3.github.io/stock-ta/stock-calculators/stock-average-price-calculator/): Average cost per share across several purchases, with total shares and total cost.
+- [CAGR calculator](https://acorbin3.github.io/stock-ta/stock-calculators/cagr-calculator/): Compound annual growth rate from a starting value, an ending value and a number of years.
+- [Pivot point calculator](https://acorbin3.github.io/stock-ta/stock-calculators/pivot-point-calculator/): Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.
+- [Moving average calculator (SMA and EMA)](https://acorbin3.github.io/stock-ta/stock-calculators/moving-average-calculator/): Simple and exponential moving averages from a pasted list of closing prices.
+- [Break-even calculator: the gain needed to recover a loss](https://acorbin3.github.io/stock-ta/stock-calculators/break-even-calculator/): The percentage gain needed to get back to even after a loss, with a full table.
+- [Risk-reward ratio calculator](https://acorbin3.github.io/stock-ta/stock-calculators/risk-reward-calculator/): Risk-reward ratio and break-even win rate from an entry, a stop and a target price.
+- [Dividend yield calculator](https://acorbin3.github.io/stock-ta/stock-calculators/dividend-yield-calculator/): Dividend yield and yearly income from a dividend, its frequency and a share price.
+- [Fibonacci retracement calculator](https://acorbin3.github.io/stock-ta/stock-calculators/fibonacci-retracement-calculator/): The 23.6 to 78.6 percent retracement levels between a swing low and a swing high.
+
 ## Common questions
 
 - Is Stock-TA free? Yes. It is free to download, shows no ads and has no in-app purchases or subscription.
